@@ -1,0 +1,14 @@
+LEX + YACC ARITHMETIC EXPRESSION
+================================
+
+Test 1: Valid Expression
+Input: 10+20*5
+Output:
+Enter the Expression:
+Valid Expression
+
+Test 2: Invalid Expression
+Input: 10+*20
+Output:
+Enter the Expression:
+Invalid Expression
